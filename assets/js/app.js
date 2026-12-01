@@ -3,7 +3,7 @@
 const landingPages = [
   { name: "Nathália Pessoa · Psi", url: "https://nathaliapessoa-psi.vercel.app/" },
   { name: "7 Raios Sagrados de Aruanda", url: "https://7-raios-sagrados-de-aruanda-delta.vercel.app/" },
-  { name: "Shopping Motors Model", url: "https://shopping-motors-model-back.vercel.app/" },
+  { name: "Shopping Motors Model", url: "https://shopping-motors-model-back.vercel.app/" }
   // { name: "Próximo Projeto",  url: "https://exemplo.vercel.app/" },
 ];
 // ─────────────────────────────────────────────────────────────────────────────
